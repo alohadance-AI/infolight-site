@@ -265,3 +265,27 @@ body {
 }
 
 .cookie-banner__text a { color: #e2caff; }
+
+.kmr-service-detail {
+  max-width: 960px;
+  padding: clamp(36px, 6vw, 75px) var(--side-pad);
+  margin: 0 auto;
+  color: var(--kmr-navy);
+}
+
+.kmr-service-detail h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.kmr-service-detail ul {
+  display: grid;
+  gap: 12px;
+  padding-left: 1.25em;
+  margin: 0 0 24px;
+}
+
+.kmr-service-detail li::marker { color: var(--kmr-violet); }
+.kmr-service-detail p { color: var(--kmr-muted); }
