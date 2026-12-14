@@ -108,3 +108,35 @@ header .bar{min-height:72px}.tag{letter-spacing:.07em}.intro{background:#f3f5f8;
 .filters button{border-radius:5px}.featured-service{background:#f8f5ff}.featured-service small{color:var(--mute)}
 .legal-copy{max-width:900px}.legal-copy h2{font-size:clamp(25px,3vw,36px);margin:30px 0 15px}.legal-copy h2:first-child{margin-top:0}
 @media(max-width:600px){header .bar{min-height:64px}.hero h1{font-size:clamp(34px,9.5vw,52px)}.hero p{max-width:100%}.hero .photo:after{background:linear-gradient(#101d39,transparent 94%)}}
+
+/* First-screen offer and quote path. Keep all contact actions plain links. */
+.hero.hero-home{padding-block:clamp(42px,5.2vw,83px)}
+.hero-home h1{font-size:clamp(43px,5.05vw,76px);max-width:17ch}
+.hero-home p.hero-description{margin:20px 0 22px;max-width:min(65%,530px)}
+.hero-home p.hero-next{font-size:14px;line-height:1.5;color:#eef0ff;margin:13px 0 0;max-width:47ch}
+.hero-home .actions>a,.quote-cta{min-height:46px}
+#services{scroll-margin-top:24px}
+.quote-strip{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;margin-top:30px;padding:24px;border:1px solid #ded4f0;border-radius:10px;background:#f2ebfb}
+.quote-strip h3{margin-bottom:8px}
+.quote-strip p{margin-bottom:0}
+.contact-intro h1{font-size:clamp(34px,4.8vw,66px)}
+.contact-intro .lead{margin-bottom:22px}
+.quote-contact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;max-width:870px;padding:22px 25px;background:white;border:1px solid #ded4f0;border-radius:10px}
+.quote-contact h2{font-size:clamp(20px,2.1vw,28px);margin-bottom:9px}
+.quote-contact ol{margin:0;padding-left:21px}
+.quote-contact li{margin-bottom:4px}
+.quote-contact-links{list-style:none;margin:0 0 10px;padding:0}
+.quote-contact-links a{display:inline-flex;align-items:center;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+.quote-contact p{font-size:14px;margin:0 0 7px}
+@media(max-width:720px){.quote-contact{grid-template-columns:1fr}.hero-home p.hero-description{max-width:min(78%,530px)}}
+@media(max-width:600px){
+  .hero.hero-home{padding:30px 0 104px}
+  .hero-home h1{font-size:clamp(31px,8.8vw,47px)}
+  .hero-home .photo{height:190px;min-height:0}
+  .hero-home .photo:after{background:linear-gradient(#101d39,#101d3970 50%,transparent)}
+  .hero-home p.hero-description{max-width:100%;margin:14px 0 16px}
+  .hero-home p.hero-next{margin-top:11px}
+  .hero-home .actions>a{flex:none;padding-inline:12px}
+  .contact-intro{padding-top:33px}
+  .quote-contact,.quote-strip{padding:17px}
+}
