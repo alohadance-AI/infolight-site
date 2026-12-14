@@ -14,9 +14,3 @@ for(const button of filters)button.onclick=()=>{
  const ids=button.dataset.ids.split(',')
  document.querySelectorAll('.service').forEach((item,i)=>item.hidden=!ids.includes(String(i)))
 }
-const banner=document.getElementById('cookies'),key='infolight_cookie_consent'
-try{banner.hidden=!!localStorage.getItem(key)}catch{banner.hidden=false}
-banner.querySelector('button').onclick=()=>{
- try{localStorage.setItem(key,String(Date.now()))}catch{}
- banner.hidden=true
-}
