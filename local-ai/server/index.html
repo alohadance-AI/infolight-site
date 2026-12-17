@@ -5,7 +5,7 @@
 <link rel="icon" href="/infolight-site/kmr-icon.png"><link rel="stylesheet" href="/infolight-site/site.css"><script defer src="/infolight-site/site.js"></script>
 
 
-<link rel="stylesheet" href="../gx.css"><script defer src="../quote.js?v=4"></script>
+<link rel="stylesheet" href="../gx.css?v=5"><script defer src="../quote.js?v=5"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Установка локального ИИ на ваш сервер","description":"Установим Qwen или DeepSeek на сервер компании. Проверим оборудование, настроим чат и доступ в локальной сети. Стоимость работ от 130 000 до 150 000 ₽.","url":"https://alohadance-ai.github.io/infolight-site/local-ai/server/","provider":{"@type":"Organization","name":"KMR Systems","url":"https://alohadance-ai.github.io/infolight-site/"},"offers":[{"@type":"Offer","name":"Установка и запуск","price":"130000","priceCurrency":"RUB","url":"https://alohadance-ai.github.io/infolight-site/local-ai/server/#prices"},{"@type":"Offer","name":"Запуск с нагрузочным тестом","price":"150000","priceCurrency":"RUB","url":"https://alohadance-ai.github.io/infolight-site/local-ai/server/#prices"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://alohadance-ai.github.io/infolight-site/"},{"@type":"ListItem","position":2,"name":"Локальный ИИ","item":"https://alohadance-ai.github.io/infolight-site/local-ai/"},{"@type":"ListItem","position":3,"name":"Установка локального ИИ на ваш сервер","item":"https://alohadance-ai.github.io/infolight-site/local-ai/server/"}]}]}</script>
 <style>
 .serverbox{border:1px solid #ffffff42;background:#ffffff0d;border-radius:18px;padding:clamp(20px,3vw,44px)}
@@ -46,13 +46,24 @@
 <details><summary>Можно ли установить другую модель?</summary><p>Да. По запросу проверим совместимость Mistral или другой модели, условия лицензии и стоимость установки.</p></details>
 <details><summary>Как проверить локальную обработку документов?</summary><p>Вместе с вашим администратором ограничим внешний доступ тестовой среды и проверим новый запрос с рабочего места. <a href="/infolight-site/blog/lokalnyy-ii-dlya-dokumentov/">Пример проверки с двумя версиями договора</a>.</p></details>
 </div></section>
-<section class="gxsoft" id="quote"><div class="wrap gxrequest"><div><div class="tag">Коммерческое предложение</div><h2>Запросить расчёт установки</h2>
+<section id="extra"><div class="wrap"><div class="tag">По выбору</div><h2>Дополнительные услуги</h2>
+<div class="addons">
+<article><h3>Корпоративная база знаний</h3><strong>от 100 000 ₽</strong><p>Подключим согласованный архив, настроим поиск с учётом прав доступа и проверим ссылки на исходные документы.</p></article>
+<article><h3>Интеграция с 1С</h3><strong>По расчёту</strong><p>Согласуем конфигурацию 1С, доступные данные и сценарий работы. Например, подготовку сводки по заказам за неделю.</p></article>
+<article><h3>Техническая поддержка</h3><strong>от 15 000 ₽ в месяц</strong><p>Поможем с доступом, проверим причины сбоев и восстановим работу чата. График и сроки реакции согласуем в договоре.</p></article>
+<article><h3>Обновление и тестирование</h3><strong>от 30 000 ₽ за обновление</strong><p>Сравним новую модель с текущей на ваших примерах. Проверим качество ответов и скорость, подготовим возврат к прежней версии.</p></article>
+</div></div></section><section class="gxsoft" id="quote"><div class="wrap gxrequest"><div><div class="tag">Коммерческое предложение</div><h2>Запросить расчёт установки</h2>
 <p>Выберите вариант работ. Кнопка откроет черновик письма, куда можно добавить характеристики сервера. Пароли, адреса внутренней сети и рабочие документы присылать не нужно.</p>
 <a href="mailto:service@infolight.ru">service@infolight.ru</a></div>
 <div><label>Состав работ<select id="plan"><option>Помогите выбрать</option><option>Установка и запуск — 130 000 ₽</option><option>Запуск с нагрузочным тестом — 150 000 ₽</option></select></label>
 <label>Локальная модель<select id="model"><option>Qwen</option><option>DeepSeek</option><option>Mistral</option><option>Несколько моделей</option><option>Другая модель или нужна помощь</option></select></label>
 <label>Основная задача<select id="use"><option>Работа с договорами</option><option>Анализ закупок и смет</option><option>Подготовка писем и отчётов</option><option>Поиск по внутреннему архиву</option><option>Другая задача</option></select></label>
 <label>Сколько человек будут писать одновременно?<select id="users"><option>Один</option><option>От 2 до 5</option><option>От 6 до 10</option><option>Более 10</option><option>Пока неизвестно</option></select></label>
-<p id="estimate" aria-live="polite" style="font-weight:700;color:var(--ink)"></p><a id="letter" class="btn" href="mailto:service@infolight.ru?subject=Server%20AI">Подготовить письмо →</a>
+<fieldset class="extras"><legend>Дополнительные услуги</legend>
+<label><input type="checkbox" id="kb" data-extra="База знаний">База знаний <small>от 100 000 ₽</small></label>
+<label><input type="checkbox" id="erp" data-extra="Интеграция с 1С">Интеграция с 1С <small>по расчёту</small></label>
+<label><input type="checkbox" id="care" data-extra="Техподдержка">Техподдержка <small>от 15 000 ₽/мес.</small></label>
+<label><input type="checkbox" id="upgrade" data-extra="Обновление модели">Обновление модели <small>от 30 000 ₽</small></label>
+</fieldset><p id="estimate" aria-live="polite" style="font-weight:700;color:var(--ink)"></p><a id="letter" class="btn" href="mailto:service@infolight.ru?subject=Server%20AI">Подготовить письмо →</a>
 <noscript>Укажите выбранный вариант работ и модель в письме.</noscript></div></div></section></main>
 <footer><div class="wrap"><div class="row"><strong>KMR Systems</strong><a href="/infolight-site/contact/">Контакты и реквизиты ↗</a><a href="/infolight-site/privacy/">Политика конфиденциальности</a><a href="#top">Наверх ↑</a></div></div></footer></body></html>
