@@ -140,3 +140,21 @@ header .bar{min-height:72px}.tag{letter-spacing:.07em}.intro{background:#f3f5f8;
   .contact-intro{padding-top:33px}
   .quote-contact,.quote-strip{padding:17px}
 }
+
+.proof{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:24px 0;border-bottom:1px solid var(--line);font-size:15px}
+.proof strong{font-size:18px}.proof p{margin-top:4px}
+.price-list{background:#ffffff0b;border:1px solid #ffffff3b;border-radius:18px;padding:clamp(17px,2.5vw,36px)}
+.price-list a{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;color:white;padding:14px 0;border-top:1px solid #ffffff36}
+.price-list b{color:#e1ccff;white-space:nowrap;font-size:19px}
+.gx .price-list p{font-size:14px;margin-bottom:0}
+.gxpro{margin-bottom:35px}.gxpro figure{margin:0;text-align:center;background:#101d46;border-radius:16px;color:#eeeaff;padding:12px 12px 18px}
+.gxpro svg{width:100%;display:block;max-height:310px}
+.tiers h3 small,.wideplan h3 small{font-size:14px;display:block;color:var(--mute);margin-top:6px;letter-spacing:0}
+.copyline{font-size:14px;margin:10px 0}.copyline textarea{width:100%;height:165px;font:inherit}
+.quote-contact>div{min-width:0}#serviceChoice{max-width:100%;width:100%;padding:10px;margin:8px 0 15px;background:white;color:var(--ink);font:inherit;border:1px solid #9ca7c4;border-radius:6px}
+footer a:not(.btn){color:#eef0ff}
+#details:target{scroll-margin-top:24px}
+@media(max-width:700px){.proof{align-items:flex-start;flex-direction:column}.price-list a{font-size:15px}.gxpro figure{max-width:100%}}
+.tiers h3{font-size:clamp(19px,1.65vw,24px)!important}.tiers article{min-width:0}
+@media(min-width:901px) and (max-width:1080px){.tiers article{padding:16px}}
+@media print{.testsheet .screenonly{display:none!important}}
