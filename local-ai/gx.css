@@ -1,0 +1,20 @@
+.gx{background:radial-gradient(ellipse at 78% 40%,#2a2863,transparent 53%),#0b1539;color:white}
+.gxlayout,.gxrequest{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:5%}
+.gx .tag{color:#c9baff;margin-bottom:18px}
+.gx h1{font-size:clamp(36px,4.65vw,72px);line-height:1.09}
+.gx p{color:#e3e6fa;margin:22px 0;font-size:clamp(17px,1.35vw,21px)}
+.gx .btn{background:#7532cb}
+.gx figure{margin:0;text-align:center;color:#d1d6ee;font-size:14px}
+.gx svg{display:block;width:100%}
+.gxspec{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:32px 0}
+.gxspec dt{color:var(--mute);font-size:14px}
+.gxspec dd{margin:5px 0;font-size:clamp(18px,1.6vw,25px);font-weight:700;line-height:1.3}
+.gxsoft{background:var(--soft)}
+.gxcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gxcards h3{font-size:24px}
+.gxrequest h2{margin-bottom:20px}
+.gxrequest label{display:block;font-weight:700;margin-bottom:16px}
+.gxrequest select{display:block;width:100%;min-width:0;font:inherit;color:inherit;background:white;border:1px solid #a6adc6;padding:12px 8px;border-radius:6px;margin-top:6px}
+.gxrequest>div{min-width:0}
+.gxrequest .btn{margin-bottom:12px}
+@media(max-width:900px){.gxlayout,.gxcards,.gxrequest{grid-template-columns:1fr;gap:26px}.gx figure{width:min(100%,410px);margin:auto}.gxspec{grid-template-columns:1fr 1fr;gap:15px}.gxspec dd{font-size:17px}.gx{padding:40px 0}.gx .btn,.gx .outline{padding:13px 16px}}
