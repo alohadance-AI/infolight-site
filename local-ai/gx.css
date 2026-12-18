@@ -38,3 +38,20 @@
 .extras small{margin-left:auto;color:var(--mute)}
 #estimate{white-space:pre-line}
 @media(max-width:900px){.wideplan,.addons{grid-template-columns:1fr;gap:14px}.tiers a{min-height:40px}}
+
+/* Local AI landing: decision support and accessible responsive layouts */
+.ai-hero-note{font-size:14px!important;line-height:1.55;margin:14px 0 0!important}
+.ai-eyebrow{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);font-weight:700;margin-bottom:10px}
+.ai-usecases article{min-width:0;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2vw,28px)}
+.ai-summary,.ai-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:28px 0}
+.ai-summary>div{border-top:2px solid var(--purple);padding-top:14px}
+.ai-summary p,.ai-steps p{margin:9px 0 0}
+.ai-steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ai-steps article{min-width:0;border-top:1px solid var(--line);padding-top:16px}
+.ai-steps span{display:block;font-size:14px;font-weight:700;color:var(--purple);margin-bottom:12px}
+.ai-steps h3{font-size:21px}
+.ai-process{background:var(--soft)}
+#quote,#kits,#solutions,#prices{scroll-margin-top:90px}
+.gxrequest select{font-size:16px}
+@media(max-width:900px){.ai-summary,.ai-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ai-summary,.ai-steps{grid-template-columns:1fr;gap:16px}.ai-solutions .actions{align-items:stretch;flex-direction:column}.ai-solutions .actions .btn{text-align:center}.ai-hero-note{font-size:13px!important}}
